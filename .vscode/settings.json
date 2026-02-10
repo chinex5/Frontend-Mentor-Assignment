@@ -1,0 +1,13 @@
+{
+    "git.enabled": true,
+    "git.enableCommitSigning": true,
+    "git.enableSmartCommit": true,
+    "git.terminalGitEditor": true,
+    "explorer.excludeGitIgnore": true,
+    "git.blame.editorDecoration.disableHover": true,
+    "git.blame.editorDecoration.enabled": true,
+    "git.branchRandomName.enable": true,
+    "git.mergeEditor": true,
+    "git.autofetchPeriod": 20000,
+    "git.inputValidationSubjectLength": 20000
+}

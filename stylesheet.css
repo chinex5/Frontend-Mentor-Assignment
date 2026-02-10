@@ -1,0 +1,74 @@
+/* css variables for consistent theming */
+:root {
+  /* colors */
+  --White: hsl(0, 0%, 100%);
+  --Slate-300: hsl(212, 45%, 89%);
+  --Slate-500: hsl(216, 15%, 48%);
+  --Slate-900: hsl(218, 44%, 22%);
+
+  /* font */
+  --outfit: "Outfit", sans-serif;
+}
+/* css reset */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  display: block;
+  max-width: 100%;
+  width: 375px;
+  border-radius: 10px;
+}
+.image-container {
+  padding-top: 0.5rem;
+}
+/* body and container styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--Slate-300);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--White);
+  width: 325px;
+  border-radius: 20px;
+  padding: 10px;
+}
+/* content section styling */
+.content {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+}
+.content > h1 {
+  font-size: 25px;
+  color: var(--Slate-900);
+  font-weight: 700;
+  padding-top: 24px;
+  padding-bottom: 16px;
+  width: 320px;
+}
+.content > h1,
+.content > p {
+  font-family: var(--outfit);
+}
+.content > p {
+  font-size: 15px;
+  color: var(--Slate-500);
+  font-weight: 400;
+  width: 280px;
+}
+.attribution > a[href="#"] {
+  color: brown;
+}
